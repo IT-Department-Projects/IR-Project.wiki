@@ -25,3 +25,12 @@ ImageFind is a Search Engine for Data Driven Diagrams that it is able to “expa
         - Link to Phase 2 tasks
         - Final project code
     - Future Enhancements
+
+## Student 
+* [Salman Shah](https://github.com/salman-bhai)
+* Aiman Abdullah
+* Rashika Chowlek
+* Adwaith G.
+
+## Mentor 
+Dr. Sowmya Kamath
